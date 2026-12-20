@@ -645,7 +645,7 @@ const NewLanding: React.FC = () => {
             <div className="container mx-auto px-5">
               <div className="grid md:grid-cols-2 gap-12">
               <form 
-                action="https://formsubmit.co/raphael@siveva.com" 
+                action="https://formsubmit.co/contact@siveva.com" 
                 method="POST"
                 className="p-3 border-2 flex flex-col rounded-lg backdrop-blur-sm" 
                 style={{ borderColor: '#3D2F57', background: 'radial-gradient(circle at top left, rgba(61, 47, 87, 0.3) 0%, rgba(34, 32, 84, 0.2) 100%)' }}
@@ -704,7 +704,7 @@ const NewLanding: React.FC = () => {
                     <Mail className="w-9 h-9 text-[#3D2F57] me-3 flex-shrink-0" />
                     <div>
                       <h5 className="text-white text-xl mb-0">Email</h5>
-                      <p className="text-[#3D2F57] text-sm">raphael@siveva.com</p>
+                      <p className="text-[#3D2F57] text-sm">contact@siveva.com</p>
                     </div>
                   </div>
                 </div>

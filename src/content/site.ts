@@ -3,7 +3,7 @@
 export const SITE = {
   name: "Siveva",
   url: "https://siveva.com",
-  email: "raphael@siveva.com",
+  email: "contact@siveva.com",
   linkedin: "https://www.linkedin.com/company/106565801/",
   city: "Paris",
   logo: "https://siveva.com/android-chrome-512x512.png",

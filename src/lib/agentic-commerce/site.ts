@@ -3,7 +3,7 @@ export const agenticSiteConfig = {
   shortName: "Agentic Commerce",
   organization: "Siveva",
   url: "https://siveva.com",
-  email: "raphael@siveva.com",
+  email: "contact@siveva.com",
   path: {
     en: "/en/agentic-commerce",
     fr: "/fr/agentic-commerce",
