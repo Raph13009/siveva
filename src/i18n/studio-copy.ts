@@ -129,7 +129,7 @@ const homeFr: HomeChrome = {
   methodTitleSerif: "sans zone grise.",
   methodIntro: "À chaque étape, vous savez ce qui est fait, ce qui arrive ensuite et pourquoi.",
   quote:
-    "BoostAI a su comprendre notre besoin très rapidement et livrer une solution propre, efficace et parfaitement fonctionnelle. Une collaboration fluide du début à la fin.",
+    "Siveva a su comprendre notre besoin très rapidement et livrer une solution propre, efficace et parfaitement fonctionnelle. Une collaboration fluide du début à la fin.",
   quoteRole: "Fondateur de MyTable",
   faqTitle: "Questions fréquentes",
   contactTitle: "Parlons de votre projet.",
@@ -168,7 +168,7 @@ const homeEn: HomeChrome = {
   methodTitleSerif: "no grey area.",
   methodIntro: "At every step you know what is done, what comes next, and why.",
   quote:
-    "BoostAI understood our need very quickly and delivered a clean, effective, fully working solution. A smooth collaboration from start to finish.",
+    "Siveva understood our need very quickly and delivered a clean, effective, fully working solution. A smooth collaboration from start to finish.",
   quoteRole: "Founder of MyTable",
   faqTitle: "FAQ",
   contactTitle: "Let's talk about your project.",
