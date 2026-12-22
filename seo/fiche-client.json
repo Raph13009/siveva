@@ -141,6 +141,18 @@
         "service": "site web sur mesure"
       },
       {
+        "nom": "C2PA",
+        "livrable": "site de courtier en prêt immobilier, livré avec le référencement web et le GEO",
+        "url": "/project/11",
+        "service": "site web sur mesure"
+      },
+      {
+        "nom": "2MA Conseils",
+        "livrable": "site de conseiller en gestion de patrimoine, livré avec le référencement web et le GEO",
+        "url": "/project/12",
+        "service": "site web sur mesure"
+      },
+      {
         "nom": "Blue Garden",
         "livrable": "site vitrine pour une association, avec page contact et section événements",
         "url": "/project/5",

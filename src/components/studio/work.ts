@@ -122,6 +122,39 @@ const WEB: Omit<Case, "type" | "href">[] = [
     fg: "#1b1b1b",
   },
   {
+    id: "11",
+    name: "C2PA",
+    metaTitle: "C2PA – Site de courtage en prêt immobilier, SEO et GEO",
+    category: "Site de courtier en crédit",
+    stackShort: "Next.js · SEO · GEO",
+    intro:
+      "Plateforme web du cabinet C2PA, courtier en prêt immobilier à Mouriès, pensée pour présenter l'offre, les taux et les simulateurs, puis transformer la recherche locale en demandes d'étude.",
+    summary:
+      "C2PA est le site du cabinet de Yoan Panafieu Rus, courtier en crédit et assurances de prêt en Provence. La plateforme présente les solutions de financement, les taux du moment, des simulateurs et des pages locales. Livrée avec le référencement web et le GEO, elle a fait progresser les recherches vers le cabinet dans les mois suivants, puis les demandes envoyées par le formulaire. L'évolution des recherches et des formulaires est comparable à celle de 2MA Conseils.",
+    stack: ["Next.js", "Référencement web", "GEO", "Pages locales", "Simulateurs", "Formulaire de contact"],
+    features: [
+      "Page d'accueil avec taux du moment, appel à l'étude gratuite et prise de contact",
+      "Présentation des solutions\u00a0: prêt immobilier, prêt relais, PTZ, rachat de crédits, prêt hypothécaire",
+      "Simulateur de crédit immobilier et outil d'optimisation du budget",
+      "Pages locales pour les communes de Provence couvertes par le cabinet",
+      "Avis clients et contenus pédagogiques pour le référencement",
+      "Parcours de demande d'étude, pensé pour le SEO et pour être cité par les assistants IA",
+    ],
+    tags: ["Next.js", "SEO", "GEO", "Courtage", "Simulateur"],
+    cover: shot(`${R}/c2pa/c2pa-hero.webp`, 2880, 1800),
+    card: `${R}/c2pa/c2pa-hero.webp`,
+    cardPos: "left top",
+    layout: "wide",
+    gallery: [
+      shot(`${R}/c2pa/c2pa-role.webp`, 2880, 1800),
+      shot(`${R}/c2pa/c2pa-solutions.webp`, 2880, 1800),
+      shot(`${R}/c2pa/c2pa-simulateur.webp`, 2880, 1800),
+      shot(`${R}/c2pa/c2pa-avis.webp`, 2880, 1800),
+    ],
+    bg: "#efe8dc",
+    fg: "#2c3324",
+  },
+  {
     id: "8",
     name: "Koacher",
     metaTitle: "KOACHER B2B – Site web de présentation commerciale",
@@ -385,6 +418,40 @@ const WEB: Omit<Case, "type" | "href">[] = [
     bg: "#0f0f16",
     fg: "#cfc8ff",
   },
+  {
+    id: "12",
+    name: "2MA Conseils",
+    metaTitle: "2MA CONSEILS – Site de gestion de patrimoine, SEO et GEO",
+    category: "Site de conseiller en patrimoine",
+    stackShort: "Next.js · SEO · GEO",
+    intro:
+      "Plateforme web du cabinet 2MA Conseils, gestion de patrimoine à Marennes, conçue pour expliquer la méthode, rassurer et obtenir des demandes de rendez-vous.",
+    summary:
+      "2MA Conseils est le site du cabinet de Mathieu Montillet, conseiller en gestion de patrimoine au sud de Lyon. La plateforme présente le métier, les étapes de vie, la méthode en quatre temps, un simulateur d'épargne et un formulaire de rendez-vous. Livrée avec le référencement web et le GEO, elle a fait progresser les recherches vers le cabinet dans les mois suivants, puis les demandes envoyées par le formulaire. L'évolution des recherches et des formulaires est comparable à celle de C2PA.",
+    stack: ["Next.js", "Référencement web", "GEO", "Simulateur", "Formulaire de contact"],
+    features: [
+      "Page d'accueil qui présente le cabinet, le fondateur et la prise de rendez-vous",
+      "Parcours par étapes de vie\u00a0: bâtir, protéger, développer, préparer, transmettre",
+      "Méthode en quatre étapes, de la découverte au suivi annuel",
+      "Simulateur d'épargne pour illustrer l'effet des versements dans le temps",
+      "FAQ et contenus de réassurance, dont les informations ORIAS",
+      "Formulaire de rappel, pensé pour le SEO et pour être cité par les assistants IA",
+    ],
+    tags: ["Next.js", "SEO", "GEO", "Patrimoine", "Formulaire"],
+    cover: shot(`${R}/2ma/2ma-hero.webp`, 2880, 1800),
+    card: `${R}/2ma/2ma-hero.webp`,
+    cardPos: "left top",
+    layout: "wide",
+    gallery: [
+      shot(`${R}/2ma/2ma-metier.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-methode.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-simulateur.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-faq.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-contact.webp`, 2880, 1800),
+    ],
+    bg: "#f3efe6",
+    fg: "#1c2430",
+  },
 ];
 
 const AGENTS: Omit<Case, "type" | "href">[] = [
@@ -540,6 +607,18 @@ const EN_CASE: Record<string, Partial<Pick<Case, "category" | "metaTitle" | "int
     metaTitle: "MYTABLE – Full-stack booking and mission management platform",
     intro: "Full platform where clients book a chef at home, manage requests and communicate in realtime.",
     summary: "MYTABLE is a large B2C/B2B platform built fully in TypeScript with Supabase/PostgreSQL. It covers the full business cycle: client acquisition, chef booking, realtime coordination, mission management and automated communication.",
+  },
+  "web:11": {
+    category: "Mortgage broker website",
+    metaTitle: "C2PA – Mortgage broker website, SEO and GEO",
+    intro: "Website for C2PA, a mortgage broker in Mouriès, built to present the offer, current rates and simulators, then turn local searches into study requests.",
+    summary: "C2PA is the website of Yoan Panafieu Rus, a credit and loan-insurance broker in Provence. It presents financing solutions, current rates, simulators and local pages. Delivered with web SEO and GEO, it increased searches for the firm in the following months, then form requests. The rise in searches and form fills is comparable to 2MA Conseils.",
+  },
+  "web:12": {
+    category: "Wealth advisory website",
+    metaTitle: "2MA CONSEILS – Wealth advisory website, SEO and GEO",
+    intro: "Website for 2MA Conseils, a wealth management firm in Marennes, built to explain the method, build trust and collect appointment requests.",
+    summary: "2MA Conseils is the website of Mathieu Montillet, a wealth adviser south of Lyon. It presents the practice, life stages, a four-step method, a savings simulator and an appointment form. Delivered with web SEO and GEO, it increased searches for the firm in the following months, then form requests. The rise in searches and form fills is comparable to C2PA.",
   },
   "web:8": {
     category: "Loyalty-test marketplace",
