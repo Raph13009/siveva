@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from "react";
-import { useLocation, useSearchParams } from "@/lib/router-compat";
+import { useSearchParams } from "@/lib/router-compat";
 import MetaTags from "@/components/seo/MetaTags";
 import { gsap, Icon, MOTION_OK, ScrollTrigger, StLink, useGSAP } from "@/components/studio/motion";
 import { PageHero } from "@/components/studio/PageHero";
@@ -10,7 +10,6 @@ import { CASES, localizeCase, typeLabel, type Case } from "@/components/studio/w
 import { useLocale } from "@/i18n/locale-context";
 import { realisationsCopy } from "@/i18n/studio-copy";
 
-type Filter = "tout" | "web" | "agents";
 type View = "grille" | "liste";
 
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -87,7 +86,7 @@ function WorkGrid({ items }: { items: Case[] }) {
     <ul className="st-wgrid" ref={rootRef}>
       {items.map((item, i) => (
         <li className="st-wcard" key={`${item.type}-${item.id}`} style={caseColors(item)}>
-          <StLink href={item.href} cursor={item.type === "agent" ? "Voir l'agent" : "Voir le projet"}>
+          <StLink href={item.href} cursor="Voir le projet">
             <CasePanel item={item} eager={i < 2} />
             <div className="st-wcard-meta">
               <span className="n">{pad(i + 1)}</span>
@@ -193,36 +192,19 @@ function WorkList({ items }: { items: Case[] }) {
   );
 }
 
-/** /realisations: every project and agent, filterable, as a grid or an index list. */
+/** /realisations: every project, as a grid or an index list. */
 const Realisations = () => {
   const [params, setParams] = useSearchParams();
-  const { hash } = useLocation();
   const { locale } = useLocale();
   const copy = realisationsCopy[locale];
   const localized = CASES.map((c) => localizeCase(c, locale));
-  const web = localized.filter((c) => c.type === "web");
-  const agents = localized.filter((c) => c.type === "agent");
-  const FILTERS: { id: Filter; label: string; items: Case[] }[] = [
-    { id: "tout", label: copy.filters.tout, items: localized },
-    { id: "web", label: copy.filters.web, items: web },
-    { id: "agents", label: copy.filters.agents, items: agents },
-  ];
-  const filter: Filter = params.get("filtre") === "agents" ? "agents" : params.get("filtre") === "web" ? "web" : "tout";
   const view: View = params.get("vue") === "liste" ? "liste" : "grille";
-  const current = FILTERS.find((f) => f.id === filter) ?? FILTERS[0];
   const bodyRef = useRef<HTMLDivElement>(null);
   const firstRender = useRef(true);
 
-  // Old links pointed to /realisations#agents
-  useEffect(() => {
-    if (hash === "#agents") setParams({ filtre: "agents" }, { replace: true });
-  }, [hash, setParams]);
-
-  const update = (next: { filtre?: Filter; vue?: View }) => {
-    const f = next.filtre ?? filter;
+  const update = (next: { vue?: View }) => {
     const v = next.vue ?? view;
     const p: Record<string, string> = {};
-    if (f !== "tout") p.filtre = f;
     if (v !== "grille") p.vue = v;
     setParams(p, { replace: true, preventScrollReset: true });
   };
@@ -242,7 +224,7 @@ const Realisations = () => {
       );
     }
     ScrollTrigger.refresh();
-  }, [filter, view]);
+  }, [view]);
 
   return (
     <>
@@ -266,26 +248,13 @@ const Realisations = () => {
         >
           <p>
             {locale === "en"
-              ? `Platforms, MVPs, brochure sites and AI agents: a selection of ${CASES.length} projects designed and built by the studio.`
-              : `Plateformes, MVP, sites vitrines et agents IA : une sélection de ${CASES.length} projets conçus et développés par le studio.`}
+              ? `Platforms, MVPs, sites, CRM and infrastructure: a selection of ${CASES.length} projects designed and built by the studio.`
+              : `Plateformes, MVP, sites, CRM et infrastructure : une sélection de ${CASES.length} projets conçus et développés par le studio.`}
           </p>
         </PageHero>
 
         <section className="st-work-index" aria-label={locale === "en" ? "Work list" : "Liste des réalisations"}>
           <div className="st-wtools">
-            <div className="st-wfilters" role="group" aria-label={locale === "en" ? "Filter work" : "Filtrer les réalisations"}>
-              {FILTERS.map((f) => (
-                <button
-                  key={f.id}
-                  type="button"
-                  aria-pressed={filter === f.id}
-                  onClick={() => update({ filtre: f.id })}
-                >
-                  {f.label}
-                  <sup>{pad(f.items.length)}</sup>
-                </button>
-              ))}
-            </div>
             <div className="st-wviews" role="group" aria-label={locale === "en" ? "Display" : "Affichage"}>
               <button type="button" aria-pressed={view === "grille"} onClick={() => update({ vue: "grille" })}>
                 {locale === "en" ? "Grid" : "Grille"}
@@ -296,8 +265,8 @@ const Realisations = () => {
             </div>
           </div>
 
-          <div className="st-wbody" ref={bodyRef} key={`${filter}-${view}`}>
-            {view === "grille" ? <WorkGrid items={current.items} /> : <WorkList items={current.items} />}
+          <div className="st-wbody" ref={bodyRef} key={view}>
+            {view === "grille" ? <WorkGrid items={localized} /> : <WorkList items={localized} />}
           </div>
         </section>
 

@@ -304,22 +304,20 @@ export const contactCopy = {
 export const realisationsCopy = {
   fr: {
     metaTitle: "Réalisations | Siveva",
-    metaDesc: "Sites, produits SaaS et agents IA livrés en production par Siveva.",
+    metaDesc: "Sites, produits, CRM et infrastructure livrés en production par Siveva.",
     label: "(Réalisations)",
     line1: "Livré,",
     line2: "pas promis.",
     title: "Nos réalisations",
-    filters: { tout: "Tout", web: "Produits web", agents: "Agents IA" },
     previewOf: "Aperçu de",
   },
   en: {
     metaTitle: "Work | Siveva",
-    metaDesc: "Websites, SaaS products and AI agents shipped to production by Siveva.",
+    metaDesc: "Websites, products, CRM and infrastructure shipped to production by Siveva.",
     label: "(Work)",
     line1: "Shipped,",
     line2: "not promised.",
     title: "Our work",
-    filters: { tout: "All", web: "Web products", agents: "AI agents" },
     previewOf: "Preview of",
   },
 } as const;

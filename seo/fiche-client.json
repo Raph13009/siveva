@@ -153,6 +153,24 @@
         "service": "site web sur mesure"
       },
       {
+        "nom": "OPOPA Partners",
+        "livrable": "site trilingue avec CMS Insights sur Google Drive, formulaire Cloudflare, SEO et GEO",
+        "url": "/project/13",
+        "service": "site web sur mesure"
+      },
+      {
+        "nom": "CRM OPOPA",
+        "livrable": "CRM commercial auto-hébergé avec IA intégrée et sourcing, déployé sur le serveur de l'entreprise",
+        "url": "/project/14",
+        "service": "CRM"
+      },
+      {
+        "nom": "Serveur OPOPA",
+        "livrable": "infrastructure d'entreprise auto-hébergée : Dokploy, IA locale et agents en continu",
+        "url": "/project/15",
+        "service": "infrastructure"
+      },
+      {
         "nom": "Blue Garden",
         "livrable": "site vitrine pour une association, avec page contact et section événements",
         "url": "/project/5",
@@ -168,13 +186,13 @@
         "nom": "Agent OCR",
         "livrable": "agent qui extrait les tableaux de PDF identiques et génère un fichier Excel prêt à l'analyse",
         "url": "/agent/1",
-        "service": "agents IA"
+        "service": "projet"
       },
       {
         "nom": "Reporting Notion",
         "livrable": "agent qui calcule chaque semaine les statistiques d'une base client et publie un rapport dans Notion",
         "url": "/agent/2",
-        "service": "agents IA"
+        "service": "projet"
       },
       {
         "nom": "AutoReach",

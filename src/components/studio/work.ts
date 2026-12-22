@@ -1,6 +1,6 @@
 import type { Locale } from "@/i18n/config";
 /**
- * Every project and agent shown on the site: the /realisations index,
+ * Every project shown on the site: the /realisations index,
  * the case study pages (/project/:id, /agent/:id) and the homepage reel.
  * Texts come from the previous project pages; colours from each product's identity.
  */
@@ -122,6 +122,41 @@ const WEB: Omit<Case, "type" | "href">[] = [
     fg: "#1b1b1b",
   },
   {
+    id: "13",
+    name: "OPOPA Partners",
+    metaTitle: "OPOPA PARTNERS – Site trilingue, CMS Insights, SEO et GEO",
+    category: "Site corporate et Insights",
+    stackShort: "Next.js · CMS Drive · GEO",
+    intro:
+      "Plateforme d'OPOPA Partners, entre l'Europe et la Chine\u00a0: services, learning expeditions, Insights publiés depuis Google Drive, version chinoise et formulaire protégé par Cloudflare.",
+    summary:
+      "OPOPA Partners relie des entreprises européennes et chinoises par des learning expeditions, du développement commercial et du sourcing. Le site est en anglais, français et chinois. L'équipe publie les Insights depuis un CMS Google Drive, sans passer par le code\u00a0: un Google Doc, une ligne dans le tableur, et l'article paraît en anglais et en chinois. Le formulaire de contact est protégé par Cloudflare Turnstile. La stratégie SEO et GEO a produit des résultats mesurables en quelques mois\u00a0: les impressions Google sont passées de 264 en septembre 2026 à 609 en octobre, puis 1\u00a0352 en novembre, et 1\u00a0206 sur les 19 premiers jours de décembre. Sur les quatre semaines précédant le 19 décembre, des requêtes hors marque apparaissent déjà en bonne position, dont «\u00a0best greentech outsourcing companies in europe\u00a0» (position moyenne 6,5) et «\u00a0advanced manufacturing relocation europe\u00a0» (position moyenne 4,6).",
+    stack: ["Next.js", "CMS Google Drive", "Cloudflare Turnstile", "i18n EN/FR/ZH", "SEO", "GEO"],
+    features: [
+      "Site corporate pour les services, les industries et les learning expeditions",
+      "Insights publiés par l'équipe depuis Google Drive\u00a0: Docs pour le texte, Sheets pour l'index, images dans Drive",
+      "Version chinoise du site et des articles, avec bascule de langue",
+      "Formulaire de contact protégé par Cloudflare Turnstile contre les robots",
+      "Pages services et Insights écrites pour le référencement et pour être citées par les assistants IA",
+      "Suivi Search Console\u00a0: impressions en hausse nette de septembre à décembre 2026",
+    ],
+    tags: ["Next.js", "CMS", "SEO", "GEO", "Chinois", "Cloudflare"],
+    cover: shot(`${R}/opopa/opopa-hero.webp`, 2880, 1800),
+    card: `${R}/opopa/opopa-hero.webp`,
+    cardPos: "left top",
+    layout: "wide",
+    gallery: [
+      shot(`${R}/opopa/opopa-expeditions.webp`, 2880, 1800),
+      shot(`${R}/opopa/opopa-insights.webp`, 2880, 1800),
+      shot(`${R}/opopa/opopa-article.webp`, 2880, 1800),
+      shot(`${R}/opopa/opopa-zh.webp`, 2880, 1800),
+      shot(`${R}/opopa/opopa-zh-body.webp`, 2880, 1800),
+      shot(`${R}/opopa/opopa-contact.webp`, 2880, 1800),
+    ],
+    bg: "#f4f0e6",
+    fg: "#1a1a1a",
+  },
+  {
     id: "11",
     name: "C2PA",
     metaTitle: "C2PA – Site de courtage en prêt immobilier, SEO et GEO",
@@ -189,6 +224,70 @@ const WEB: Omit<Case, "type" | "href">[] = [
     ],
     bg: "#151517",
     fg: "#f0efeb",
+  },
+  {
+    id: "14",
+    name: "CRM OPOPA",
+    metaTitle: "CRM OPOPA – CRM commercial auto-hébergé, IA et sourcing",
+    category: "CRM commercial auto-hébergé",
+    stackShort: "CRM · IA · Sourcing",
+    intro:
+      "CRM d'OPOPA Partners pour le démarchage\u00a0: entreprises, contacts, opportunités, assistant IA et sourcing, hébergé sur le serveur de l'entreprise.",
+    summary:
+      "OPOPA Partners pilote son démarchage dans un CRM auto-hébergé, déployé sur le serveur de l'entreprise plutôt que dans un SaaS externe. L'équipe y suit les entreprises, les personnes, les opportunités, les tâches et les campagnes. Un assistant IA intégré crée des fiches, prépare des workflows et interroge le pipeline. Le sourcing alimente le CRM\u00a0: les entreprises identifiées pour la prospection arrivent dans le même espace que le suivi commercial. L'accès passe par un domaine dédié, derrière Cloudflare, avec base PostgreSQL, Redis et sauvegarde quotidienne. Les données commerciales restent sur l'infrastructure de l'entreprise.",
+    stack: ["CRM auto-hébergé", "Assistant IA", "Sourcing", "PostgreSQL", "Cloudflare", "Serveur dédié"],
+    features: [
+      "Pipeline commercial\u00a0: entreprises, personnes, opportunités, tâches et notes",
+      "Assistant IA dans le CRM pour créer une fiche, préparer un workflow ou interroger le pipe",
+      "Connexion MCP pour brancher l'assistant sur les outils de l'équipe",
+      "Sourcing intégré\u00a0: les entreprises ciblées pour le démarchage rejoignent le CRM",
+      "Automatisations et campagnes pour le suivi commercial",
+      "Déploiement auto-hébergé sur le serveur de l'entreprise, avec sauvegarde quotidienne",
+    ],
+    tags: ["CRM", "IA", "Sourcing", "Self-hosted", "Démarchage"],
+    cover: shot(`${R}/opopa-crm/crm-pipeline.webp`, 2880, 1800),
+    card: `${R}/opopa-crm/crm-pipeline.webp`,
+    cardPos: "left top",
+    layout: "wide",
+    gallery: [
+      shot(`${R}/opopa-crm/crm-login.webp`, 2880, 1800),
+      shot(`${R}/opopa-crm/crm-assistant.webp`, 2880, 1800),
+      shot(`${R}/opopa-crm/crm-ai.webp`, 2880, 1800),
+    ],
+    bg: "#141414",
+    fg: "#f2f2f2",
+    status: "En production",
+  },
+  {
+    id: "15",
+    name: "Serveur OPOPA",
+    metaTitle: "SERVEUR OPOPA – Infrastructure auto-hébergée, IA locale et agents",
+    category: "Infrastructure d'entreprise",
+    stackShort: "Dokploy · IA locale · Agents",
+    intro:
+      "Serveur d'entreprise auto-hébergé\u00a0: déploiements, CRM, IA locale et agents qui tournent en continu pour la société.",
+    summary:
+      "L'infrastructure d'OPOPA Partners tourne sur un serveur dédié, géré comme un environnement d'entreprise. La machine est un MINISFORUM AI X1-255\u00a0: AMD Ryzen 7 255 (8 cœurs / 16 threads, jusqu'à 4,9 GHz), 32 Go DDR5, SSD M.2 512 Go, HDMI, DisplayPort et USB4 en 4K à 120 Hz, Ethernet 2,5G, Wi-Fi 7 et Bluetooth 5.4. Dokploy orchestre les services. Le CRM commercial, le proxy et le tunnel Cloudflare y sont déployés. Une IA locale tourne sur la machine, et des agents travaillent en continu pour l'entreprise, dont la production des Insights à partir de la Search Console et du CMS. Les accès d'administration restent derrière Cloudflare Access. L'ensemble est supervisé comme une infrastructure de production, pas comme un assemblage ponctuel.",
+    stack: ["MINISFORUM AI X1-255", "Dokploy", "IA locale", "Agents", "Cloudflare", "Docker"],
+    features: [
+      "Mini PC MINISFORUM AI X1-255\u00a0: Ryzen 7 255, 32 Go DDR5, SSD 512 Go, 2,5G LAN, Wi-Fi 7",
+      "Dokploy pour déployer et faire tourner les services de l'entreprise",
+      "CRM commercial auto-hébergé, joignable sur son propre domaine",
+      "IA locale sur la machine, utilisée par les agents internes",
+      "Agents en continu, dont la veille et la publication des Insights",
+      "Tunnel et accès Cloudflare, bases non exposées sur Internet, sauvegardes",
+    ],
+    tags: ["Self-hosted", "Dokploy", "IA locale", "Agents", "Infrastructure"],
+    cover: shot(`${R}/serveur/serveur-hero.webp`, 2880, 1800),
+    card: `${R}/serveur/serveur-hero.webp`,
+    layout: "wide",
+    gallery: [
+      shot(`${R}/serveur/serveur-crm.webp`, 2880, 1800),
+      shot(`${R}/serveur/serveur-assistant.webp`, 2880, 1800),
+    ],
+    bg: "#121214",
+    fg: "#ececec",
+    status: "En production",
   },
   {
     id: "6",
@@ -589,10 +688,8 @@ export function nextCase(current: Case) {
 /** "Supabase (Auth + DB)" → "Supabase": short labels for big type. */
 export const stackLabel = (s: string) => s.replace(/\s*\(.*?\)\s*/g, "").trim();
 
-export const typeLabel = (type: CaseType, locale: Locale = "fr") =>
-  type === "agent"
-    ? locale === "en" ? "AI agent" : "Agent IA"
-    : locale === "en" ? "Web product" : "Produit web";
+export const typeLabel = (_type: CaseType, locale: Locale = "fr") =>
+  locale === "en" ? "Project" : "Projet";
 
 /** Localized display fields for case studies (EN overlays; FR is the source). */
 const EN_CASE: Record<string, Partial<Pick<Case, "category" | "metaTitle" | "intro" | "summary">>> = {
@@ -607,6 +704,24 @@ const EN_CASE: Record<string, Partial<Pick<Case, "category" | "metaTitle" | "int
     metaTitle: "MYTABLE – Full-stack booking and mission management platform",
     intro: "Full platform where clients book a chef at home, manage requests and communicate in realtime.",
     summary: "MYTABLE is a large B2C/B2B platform built fully in TypeScript with Supabase/PostgreSQL. It covers the full business cycle: client acquisition, chef booking, realtime coordination, mission management and automated communication.",
+  },
+  "web:13": {
+    category: "Corporate site and Insights",
+    metaTitle: "OPOPA PARTNERS – Trilingual site, Insights CMS, SEO and GEO",
+    intro: "OPOPA Partners platform between Europe and China: services, learning expeditions, Insights published from Google Drive, a Chinese version and a Cloudflare-protected form.",
+    summary: "OPOPA Partners connects European and Chinese companies through learning expeditions, commercial development and sourcing. The site is in English, French and Chinese. The team publishes Insights from a Google Drive CMS, without touching the code: a Google Doc, a spreadsheet row, and the article goes live in English and Chinese. The contact form is protected by Cloudflare Turnstile. The SEO and GEO work produced measurable results within a few months: Google impressions rose from 264 in September 2026 to 609 in October, then 1,352 in November, and 1,206 over the first 19 days of December. In the four weeks before 19 December, non-brand queries already appear in strong positions, including “best greentech outsourcing companies in europe” (average position 6.5) and “advanced manufacturing relocation europe” (average position 4.6).",
+  },
+  "web:14": {
+    category: "Self-hosted sales CRM",
+    metaTitle: "OPOPA CRM – Self-hosted sales CRM, AI and sourcing",
+    intro: "OPOPA Partners CRM for outreach: companies, contacts, opportunities, an AI assistant and sourcing, hosted on the company server.",
+    summary: "OPOPA Partners runs outreach in a self-hosted CRM, deployed on the company server rather than an external SaaS. The team tracks companies, people, opportunities, tasks and campaigns. An integrated AI assistant creates records, prepares workflows and queries the pipeline. Sourcing feeds the CRM: companies identified for prospecting land in the same space as commercial follow-up. Access goes through a dedicated domain, behind Cloudflare, with PostgreSQL, Redis and a daily backup. Commercial data stays on the company infrastructure.",
+  },
+  "web:15": {
+    category: "Company infrastructure",
+    metaTitle: "OPOPA SERVER – Self-hosted infrastructure, local AI and agents",
+    intro: "Self-hosted company server: deployments, CRM, local AI and agents that run continuously for the business.",
+    summary: "OPOPA Partners infrastructure runs on a dedicated server, operated as a company environment. The machine is a MINISFORUM AI X1-255: AMD Ryzen 7 255 (8 cores / 16 threads, up to 4.9 GHz), 32 GB DDR5, 512 GB M.2 SSD, HDMI, DisplayPort and USB4 at 4K 120 Hz, 2.5G Ethernet, Wi-Fi 7 and Bluetooth 5.4. Dokploy orchestrates the services. The sales CRM, proxy and Cloudflare tunnel are deployed there. Local AI runs on the machine, and agents work continuously for the company, including Insight production from Search Console and the CMS. Admin access stays behind Cloudflare Access. The whole stack is run as production infrastructure.",
   },
   "web:11": {
     category: "Mortgage broker website",

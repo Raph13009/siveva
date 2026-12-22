@@ -53,7 +53,7 @@ export function CaseStudy({ item: raw }: { item: Case }) {
   const galleryOffset = item.cover ? 1 : 0;
   const rows = galleryRows(item.gallery);
   const words = item.summary.split(" ");
-  const kind = item.type === "agent" ? "agent" : "projet";
+  const kind = "projet";
 
   const closeViewer = useCallback(() => setViewer(null), []);
 
@@ -331,7 +331,7 @@ export function CaseStudy({ item: raw }: { item: Case }) {
         </div>
         <StLink href={next.href} className="st-next" cursor="Suivant">
           <span className="st-next-top">
-            <span>({next.type === "agent" ? "Agent suivant" : "Projet suivant"})</span>
+            <span>(Projet suivant)</span>
             <span>
               {pad(nextIndex + 1)} / {pad(CASES.length)}
             </span>
