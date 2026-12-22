@@ -165,8 +165,8 @@
         "service": "CRM"
       },
       {
-        "nom": "Serveur OPOPA",
-        "livrable": "infrastructure d'entreprise auto-hébergée : Dokploy, IA locale et agents en continu",
+        "nom": "Serveur IA locale",
+        "livrable": "serveur d'IA locale mis en place à Paris : machine dédiée, Dokploy et agents en continu",
         "url": "/project/15",
         "service": "infrastructure"
       },

@@ -45,6 +45,40 @@ const R = "/realisation";
 
 const WEB: Omit<Case, "type" | "href">[] = [
   {
+    id: "12",
+    name: "2MA Conseils",
+    metaTitle: "2MA CONSEILS – Site de gestion de patrimoine, SEO et GEO",
+    category: "Site de conseiller en patrimoine",
+    stackShort: "Next.js · SEO · GEO",
+    intro:
+      "Plateforme web du cabinet 2MA Conseils, gestion de patrimoine à Marennes, conçue pour expliquer la méthode, rassurer et obtenir des demandes de rendez-vous.",
+    summary:
+      "2MA Conseils est le site du cabinet de Mathieu Montillet, conseiller en gestion de patrimoine au sud de Lyon. La plateforme présente le métier, les étapes de vie, la méthode en quatre temps, un simulateur d'épargne et un formulaire de rendez-vous. Livrée avec le référencement web et le GEO, elle a fait progresser les recherches vers le cabinet dans les mois suivants, puis les demandes envoyées par le formulaire. L'évolution des recherches et des formulaires est comparable à celle de C2PA.",
+    stack: ["Next.js", "Référencement web", "GEO", "Simulateur", "Formulaire de contact"],
+    features: [
+      "Page d'accueil qui présente le cabinet, le fondateur et la prise de rendez-vous",
+      "Parcours par étapes de vie\u00a0: bâtir, protéger, développer, préparer, transmettre",
+      "Méthode en quatre étapes, de la découverte au suivi annuel",
+      "Simulateur d'épargne pour illustrer l'effet des versements dans le temps",
+      "FAQ et contenus de réassurance, dont les informations ORIAS",
+      "Formulaire de rappel, pensé pour le SEO et pour être cité par les assistants IA",
+    ],
+    tags: ["Next.js", "SEO", "GEO", "Patrimoine", "Formulaire"],
+    cover: shot(`${R}/2ma/2ma-hero.webp`, 2880, 1800),
+    card: `${R}/2ma/2ma-hero.webp`,
+    cardPos: "left top",
+    layout: "wide",
+    gallery: [
+      shot(`${R}/2ma/2ma-metier.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-methode.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-simulateur.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-faq.webp`, 2880, 1800),
+      shot(`${R}/2ma/2ma-contact.webp`, 2880, 1800),
+    ],
+    bg: "#f3efe6",
+    fg: "#1c2430",
+  },
+  {
     id: "10",
     name: "Oenoboost",
     metaTitle: "OENOBOOST – Application éducative sur le monde du vin",
@@ -190,6 +224,34 @@ const WEB: Omit<Case, "type" | "href">[] = [
     fg: "#2c3324",
   },
   {
+    id: "15",
+    name: "Serveur IA locale",
+    metaTitle: "SERVEUR IA LOCALE – Serveur d'IA locale mis en place à Paris",
+    category: "IA locale à Paris",
+    stackShort: "IA locale · Dokploy · Agents",
+    intro:
+      "Serveur d'IA locale mis en place à Paris\u00a0: machine dédiée, modèles locaux et agents qui tournent en continu.",
+    summary:
+      "À Paris, nous avons mis en place un serveur d'IA locale, géré comme une infrastructure d'entreprise. La machine est un MINISFORUM AI X1-255\u00a0: AMD Ryzen 7 255 (8 cœurs / 16 threads, jusqu'à 4,9 GHz), 32 Go DDR5, SSD M.2 512 Go, HDMI, DisplayPort et USB4 en 4K à 120 Hz, Ethernet 2,5G, Wi-Fi 7 et Bluetooth 5.4. Dokploy orchestre les services. Une IA locale tourne sur la machine, et des agents travaillent en continu. Les accès d'administration restent derrière Cloudflare Access. L'ensemble est supervisé comme une infrastructure de production.",
+    stack: ["MINISFORUM AI X1-255", "IA locale", "Dokploy", "Agents", "Cloudflare", "Docker"],
+    features: [
+      "Serveur d'IA locale installé à Paris, sur un MINISFORUM AI X1-255",
+      "Mini PC\u00a0: Ryzen 7 255, 32 Go DDR5, SSD 512 Go, 2,5G LAN, Wi-Fi 7",
+      "IA locale sur la machine, utilisée par les agents internes",
+      "Dokploy pour déployer et faire tourner les services",
+      "Agents qui tournent en continu",
+      "Tunnel et accès Cloudflare, bases non exposées sur Internet, sauvegardes",
+    ],
+    tags: ["IA locale", "Paris", "Dokploy", "Agents", "Self-hosted"],
+    cover: shot(`${R}/serveur/serveur-hero.webp`, 2880, 1800),
+    card: `${R}/serveur/serveur-hero.webp`,
+    layout: "wide",
+    gallery: [],
+    bg: "#121214",
+    fg: "#ececec",
+    status: "En production",
+  },
+  {
     id: "8",
     name: "Koacher",
     metaTitle: "KOACHER B2B – Site web de présentation commerciale",
@@ -256,37 +318,6 @@ const WEB: Omit<Case, "type" | "href">[] = [
     ],
     bg: "#141414",
     fg: "#f2f2f2",
-    status: "En production",
-  },
-  {
-    id: "15",
-    name: "Serveur OPOPA",
-    metaTitle: "SERVEUR OPOPA – Infrastructure auto-hébergée, IA locale et agents",
-    category: "Infrastructure d'entreprise",
-    stackShort: "Dokploy · IA locale · Agents",
-    intro:
-      "Serveur d'entreprise auto-hébergé\u00a0: déploiements, CRM, IA locale et agents qui tournent en continu pour la société.",
-    summary:
-      "L'infrastructure d'OPOPA Partners tourne sur un serveur dédié, géré comme un environnement d'entreprise. La machine est un MINISFORUM AI X1-255\u00a0: AMD Ryzen 7 255 (8 cœurs / 16 threads, jusqu'à 4,9 GHz), 32 Go DDR5, SSD M.2 512 Go, HDMI, DisplayPort et USB4 en 4K à 120 Hz, Ethernet 2,5G, Wi-Fi 7 et Bluetooth 5.4. Dokploy orchestre les services. Le CRM commercial, le proxy et le tunnel Cloudflare y sont déployés. Une IA locale tourne sur la machine, et des agents travaillent en continu pour l'entreprise, dont la production des Insights à partir de la Search Console et du CMS. Les accès d'administration restent derrière Cloudflare Access. L'ensemble est supervisé comme une infrastructure de production, pas comme un assemblage ponctuel.",
-    stack: ["MINISFORUM AI X1-255", "Dokploy", "IA locale", "Agents", "Cloudflare", "Docker"],
-    features: [
-      "Mini PC MINISFORUM AI X1-255\u00a0: Ryzen 7 255, 32 Go DDR5, SSD 512 Go, 2,5G LAN, Wi-Fi 7",
-      "Dokploy pour déployer et faire tourner les services de l'entreprise",
-      "CRM commercial auto-hébergé, joignable sur son propre domaine",
-      "IA locale sur la machine, utilisée par les agents internes",
-      "Agents en continu, dont la veille et la publication des Insights",
-      "Tunnel et accès Cloudflare, bases non exposées sur Internet, sauvegardes",
-    ],
-    tags: ["Self-hosted", "Dokploy", "IA locale", "Agents", "Infrastructure"],
-    cover: shot(`${R}/serveur/serveur-hero.webp`, 2880, 1800),
-    card: `${R}/serveur/serveur-hero.webp`,
-    layout: "wide",
-    gallery: [
-      shot(`${R}/serveur/serveur-crm.webp`, 2880, 1800),
-      shot(`${R}/serveur/serveur-assistant.webp`, 2880, 1800),
-    ],
-    bg: "#121214",
-    fg: "#ececec",
     status: "En production",
   },
   {
@@ -517,40 +548,6 @@ const WEB: Omit<Case, "type" | "href">[] = [
     bg: "#0f0f16",
     fg: "#cfc8ff",
   },
-  {
-    id: "12",
-    name: "2MA Conseils",
-    metaTitle: "2MA CONSEILS – Site de gestion de patrimoine, SEO et GEO",
-    category: "Site de conseiller en patrimoine",
-    stackShort: "Next.js · SEO · GEO",
-    intro:
-      "Plateforme web du cabinet 2MA Conseils, gestion de patrimoine à Marennes, conçue pour expliquer la méthode, rassurer et obtenir des demandes de rendez-vous.",
-    summary:
-      "2MA Conseils est le site du cabinet de Mathieu Montillet, conseiller en gestion de patrimoine au sud de Lyon. La plateforme présente le métier, les étapes de vie, la méthode en quatre temps, un simulateur d'épargne et un formulaire de rendez-vous. Livrée avec le référencement web et le GEO, elle a fait progresser les recherches vers le cabinet dans les mois suivants, puis les demandes envoyées par le formulaire. L'évolution des recherches et des formulaires est comparable à celle de C2PA.",
-    stack: ["Next.js", "Référencement web", "GEO", "Simulateur", "Formulaire de contact"],
-    features: [
-      "Page d'accueil qui présente le cabinet, le fondateur et la prise de rendez-vous",
-      "Parcours par étapes de vie\u00a0: bâtir, protéger, développer, préparer, transmettre",
-      "Méthode en quatre étapes, de la découverte au suivi annuel",
-      "Simulateur d'épargne pour illustrer l'effet des versements dans le temps",
-      "FAQ et contenus de réassurance, dont les informations ORIAS",
-      "Formulaire de rappel, pensé pour le SEO et pour être cité par les assistants IA",
-    ],
-    tags: ["Next.js", "SEO", "GEO", "Patrimoine", "Formulaire"],
-    cover: shot(`${R}/2ma/2ma-hero.webp`, 2880, 1800),
-    card: `${R}/2ma/2ma-hero.webp`,
-    cardPos: "left top",
-    layout: "wide",
-    gallery: [
-      shot(`${R}/2ma/2ma-metier.webp`, 2880, 1800),
-      shot(`${R}/2ma/2ma-methode.webp`, 2880, 1800),
-      shot(`${R}/2ma/2ma-simulateur.webp`, 2880, 1800),
-      shot(`${R}/2ma/2ma-faq.webp`, 2880, 1800),
-      shot(`${R}/2ma/2ma-contact.webp`, 2880, 1800),
-    ],
-    bg: "#f3efe6",
-    fg: "#1c2430",
-  },
 ];
 
 const AGENTS: Omit<Case, "type" | "href">[] = [
@@ -718,10 +715,10 @@ const EN_CASE: Record<string, Partial<Pick<Case, "category" | "metaTitle" | "int
     summary: "OPOPA Partners runs outreach in a self-hosted CRM, deployed on the company server rather than an external SaaS. The team tracks companies, people, opportunities, tasks and campaigns. An integrated AI assistant creates records, prepares workflows and queries the pipeline. Sourcing feeds the CRM: companies identified for prospecting land in the same space as commercial follow-up. Access goes through a dedicated domain, behind Cloudflare, with PostgreSQL, Redis and a daily backup. Commercial data stays on the company infrastructure.",
   },
   "web:15": {
-    category: "Company infrastructure",
-    metaTitle: "OPOPA SERVER – Self-hosted infrastructure, local AI and agents",
-    intro: "Self-hosted company server: deployments, CRM, local AI and agents that run continuously for the business.",
-    summary: "OPOPA Partners infrastructure runs on a dedicated server, operated as a company environment. The machine is a MINISFORUM AI X1-255: AMD Ryzen 7 255 (8 cores / 16 threads, up to 4.9 GHz), 32 GB DDR5, 512 GB M.2 SSD, HDMI, DisplayPort and USB4 at 4K 120 Hz, 2.5G Ethernet, Wi-Fi 7 and Bluetooth 5.4. Dokploy orchestrates the services. The sales CRM, proxy and Cloudflare tunnel are deployed there. Local AI runs on the machine, and agents work continuously for the company, including Insight production from Search Console and the CMS. Admin access stays behind Cloudflare Access. The whole stack is run as production infrastructure.",
+    category: "Local AI in Paris",
+    metaTitle: "LOCAL AI SERVER – On-prem AI server set up in Paris",
+    intro: "Local AI server set up in Paris: dedicated machine, local models and agents that run continuously.",
+    summary: "In Paris, we set up a local AI server, operated as company infrastructure. The machine is a MINISFORUM AI X1-255: AMD Ryzen 7 255 (8 cores / 16 threads, up to 4.9 GHz), 32 GB DDR5, 512 GB M.2 SSD, HDMI, DisplayPort and USB4 at 4K 120 Hz, 2.5G Ethernet, Wi-Fi 7 and Bluetooth 5.4. Dokploy orchestrates the services. Local AI runs on the machine, and agents work continuously. Admin access stays behind Cloudflare Access. The whole stack is run as production infrastructure.",
   },
   "web:11": {
     category: "Mortgage broker website",
