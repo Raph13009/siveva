@@ -1,5 +1,32 @@
 [
   {
+    "slug": "crm-sur-mesure",
+    "url": "https://siveva.com/blog/crm-sur-mesure",
+    "title": "CRM sur mesure : SaaS ou développement",
+    "primaryKeyword": "crm sur mesure",
+    "keywords": [
+      "crm sur mesure",
+      "développement crm sur mesure",
+      "crm saas",
+      "crm auto-hébergé"
+    ],
+    "category": "developpement-logiciel",
+    "status": "published",
+    "date": "2026-12-24",
+    "sources": [
+      "https://legal.hubspot.com/hubspot-product-and-services-catalog/products",
+      "https://www.hubspot.com/pricing/smart-crm",
+      "https://www.cnil.fr/fr/rgpd-comment-bien-identifier-son-role",
+      "https://www.cnil.fr/fr/securite-gerer-la-sous-traitance",
+      "https://www.cnil.fr/fr/transferts-de-donnees-hors-ue-le-cadre-general-prevu-par-le-rgpd",
+      "https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on"
+    ],
+    "score": 71,
+    "reason": "Autocomplete crm sur mesure. Intention commerciale développement logiciel. Aucune page du site ne traite le choix SaaS ou CRM sur mesure. Search Console Siveva trop faible pour trancher.",
+    "loggedAt": "2026-12-24",
+    "metrics": []
+  },
+  {
     "slug": "integration-llm-logiciel-sur-mesure",
     "url": "https://siveva.com/blog/integration-llm-logiciel-sur-mesure",
     "title": "Intégrer un LLM dans un logiciel sur mesure",
