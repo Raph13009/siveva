@@ -50,8 +50,22 @@ export const HOME_WORK = [
   { type: "web", id: "7" },
 ] as const;
 
-/** Names already shown on the previous site. */
-export const HOME_CLIENTS = ["Codig", "Avenirea", "Blue Garden", "Autoreach", "Kivaia", "MyTable", "Koacher"];
+export type HomeClient = {
+  name: string;
+  /** Real logo file. Absent when no usable mark was found. */
+  logo?: string;
+};
+
+/** Clients shown in the homepage trust band. */
+export const HOME_CLIENTS: HomeClient[] = [
+  { name: "Codig", logo: "/images/clients/codig.png" },
+  { name: "Koacher", logo: "/images/clients/koacher.png" },
+  { name: "C2PA", logo: "/images/clients/c2pa.png" },
+  { name: "Autoreach" },
+  { name: "2MA Conseils", logo: "/images/clients/2ma-conseils.png" },
+  { name: "Kivaia", logo: "/images/clients/kivaia.png" },
+  { name: "MyTable", logo: "/images/clients/mytable.png" },
+];
 
 export const HOME_FAQ: Faq[] = [
   {

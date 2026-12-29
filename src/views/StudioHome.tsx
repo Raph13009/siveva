@@ -2,6 +2,7 @@
 
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import { Band, FaqList, SectionHead } from "@/components/offer/Blocks";
+import { ClientMarquee } from "@/components/offer/ClientMarquee";
 import { LeadForm } from "@/components/offer/LeadForm";
 import { PageSeo } from "@/components/offer/PageSeo";
 import { PerimeterDiagram } from "@/components/offer/PerimeterDiagram";
@@ -63,11 +64,7 @@ const StudioHome = () => {
             </div>
             <div className="of-trust">
               <span>{chrome.trust}</span>
-              <ul>
-                {HOME_CLIENTS.map((c) => (
-                  <li key={c}>{c}</li>
-                ))}
-              </ul>
+              <ClientMarquee clients={HOME_CLIENTS} />
             </div>
           </div>
         </header>
