@@ -211,12 +211,12 @@ export default {
 				'ac-secondary-container': 'var(--ac-secondary-container)',
 				'ac-on-secondary-container': 'var(--ac-on-secondary-container)',
 				/* Siveva brand (New_branding guidelines) */
-				'boost-navy': '#0B1028',
-				'boost-indigo': '#4B49D1',
-				'boost-purple': '#3820E8',
-				'boost-paper': '#F8F9FB',
-				'boost-soft': '#E8E7FF',
-				'boost-muted': '#94A3B8',
+				'boost-navy': '#352E33',
+				'boost-indigo': '#C96A40',
+				'boost-purple': '#B45A38',
+				'boost-paper': '#FFF8F2',
+				'boost-soft': '#FBEADF',
+				'boost-muted': '#6A5C58',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

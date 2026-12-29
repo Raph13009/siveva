@@ -14,6 +14,7 @@ import "@/styles/studio.css";
 import "@/styles/agentic-commerce.css";
 import "@/styles/studio-pages.css";
 import "@/styles/offer.css";
+import "@/styles/brand-theme.css";
 import "@/index.css";
 
 export function SiteDocument({ lang, children }: { lang: string; children: ReactNode }) {
@@ -28,10 +29,10 @@ export function SiteDocument({ lang, children }: { lang: string; children: React
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
         <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
         <link rel="manifest" href="/site.webmanifest" />
-        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#274DE9" />
+        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#C96A40" />
         <link rel="shortcut icon" href="/favicon.ico" />
-        <meta name="msapplication-TileColor" content="#274DE9" />
-        <meta name="theme-color" content="#274DE9" />
+        <meta name="msapplication-TileColor" content="#F2B38D" />
+        <meta name="theme-color" content="#FFF8F2" />
       </head>
       <body suppressHydrationWarning>
         <LocaleProvider locale={locale}>

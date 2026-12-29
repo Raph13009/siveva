@@ -65,7 +65,7 @@ export function Providers({ children }: { children: ReactNode }) {
         <Toaster />
         <Sonner />
         <Behaviours />
-        <div className="min-h-screen bg-[#F8F9FB]">
+        <div className="min-h-screen bg-[#FFF8F2]">
           <Navbar />
           <PageTransitionProvider>{children}</PageTransitionProvider>
         </div>

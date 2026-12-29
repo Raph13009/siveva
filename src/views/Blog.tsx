@@ -11,6 +11,7 @@ import { DIAGNOSTIC_HREF } from "@/content/site";
 import { useLocale } from "@/i18n/locale-context";
 import { getUi } from "@/i18n/ui";
 import "@/styles/blog.css";
+import "@/styles/brand-theme.css";
 
 const PAGE_SIZE = 9;
 

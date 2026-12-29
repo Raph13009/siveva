@@ -8,6 +8,7 @@ import { getIaLinks, getMainNav, getMenuPages, getSectorLinks, getServiceLinks }
 import { LenisContext, StLink } from "@/components/studio/motion";
 import { SivevaWordmark } from "@/components/brand/SivevaWordmark";
 import { LanguageSwitch } from "@/components/studio/LanguageSwitch";
+import { useHeaderTone } from "@/components/studio/useHeaderTone";
 import type { NavLink } from "@/content/nav";
 import { stripLocale } from "@/i18n/path";
 
@@ -32,7 +33,7 @@ function cta(pathname: string, labels: { start: string; diagnostic: string }) {
   return { href: "/contact", label: labels.start };
 }
 
-/** Fixed header in difference blend, with a paper mega menu for Services and Secteurs. */
+/** Fixed header with an adaptive orange wordmark, and a paper mega menu for Services and Secteurs. */
 export function StudioHeader() {
   const { pathname } = useLocation();
   const { locale } = useLocale();
@@ -67,8 +68,10 @@ export function StudioHeader() {
   const [mega, setMega] = useState<Mega | null>(null);
   const lastMega = useRef<Mega>("services");
   const closeTimer = useRef<number | undefined>(undefined);
+  const headerRef = useRef<HTMLElement>(null);
   const lenis = useContext(LenisContext);
   const firstRun = useRef(true);
+  useHeaderTone(headerRef);
 
   if (mega) lastMega.current = mega;
 
@@ -128,10 +131,14 @@ export function StudioHeader() {
 
   return (
     <>
-      <header className="st-header" onMouseLeave={scheduleClose} onKeyDown={onEscape}>
-        <StLink href="/" className="st-logo" aria-label="Siveva" onNavigate={close}>
+      <StLink href="/" className="st-logo" data-tone="orange" aria-label="Siveva" onNavigate={close}>
+        <SivevaWordmark />
+      </StLink>
+
+      <header ref={headerRef} className="st-header" onMouseLeave={scheduleClose} onKeyDown={onEscape}>
+        <span className="st-logo-slot" aria-hidden="true">
           <SivevaWordmark />
-        </StLink>
+        </span>
 
         <nav className="st-nav" aria-label={locale === "en" ? "Main navigation" : "Navigation principale"}>
           {mainNav.map((item) =>
@@ -162,9 +169,9 @@ export function StudioHeader() {
 
         <div className="st-header-end">
           <LanguageSwitch />
-          <StLink href={action.href} className="st-pill">
+          <span className="st-pill st-cta-slot" aria-hidden="true">
             {action.label}
-          </StLink>
+          </span>
         </div>
 
         <button
@@ -179,6 +186,10 @@ export function StudioHeader() {
           <span />
         </button>
       </header>
+
+      <StLink href={action.href} className="st-pill st-header-cta">
+        {action.label}
+      </StLink>
 
       <div
         className="of-mega"

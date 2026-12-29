@@ -9,6 +9,7 @@ import { findCategory, formatDate, relatedPosts } from "@/content/blog";
 import { CTA_COPY } from "@/content/blog-cta";
 import { postImageUrl, postPath, postSchemas, schemaDate, type Post } from "@/content/blog-seo";
 import "@/styles/blog.css";
+import "@/styles/brand-theme.css";
 import { useLocale } from "@/i18n/locale-context";
 import { getUi } from "@/i18n/ui";
 

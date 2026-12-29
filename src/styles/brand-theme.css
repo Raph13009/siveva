@@ -1,0 +1,405 @@
+/* ==========================================================================
+   Siveva — Orange pastel theme.
+   Loaded after the studio stylesheets. Tokens live in studio.css / offer.css.
+   See docs/design-system.md.
+   ========================================================================== */
+
+.studio {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Dark-era surfaces become warm light surfaces. Anthracite stays for text. */
+.studio .of-page,
+.studio .of-sec,
+.studio .of-sec--ink2,
+.studio .of-hero,
+.studio .of-lead-sec,
+.studio .of-updated,
+.studio .st-hero,
+.studio .st-manifesto,
+.studio .st-method,
+.studio .st-voices,
+.studio .st-loader,
+.studio .st-menu,
+.studio .st-phero,
+.studio .st-cta,
+.studio .st-work-index,
+.studio .st-case-summary,
+.studio .st-case-gallery,
+.studio .st-case-next,
+.studio .st-about-photo,
+.studio .st-about-story,
+.studio .st-about-net,
+.studio .st-404,
+.studio .st-convert-why,
+.studio .st-faq,
+.studio .st-legal,
+.studio .st-convert,
+.studio .st-contact,
+.studio .st-steps-bar {
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+.studio .of-sec--ink2,
+.studio .st-about-photo-frame {
+  background-color: var(--paper-2);
+}
+
+.studio .of-sec--paper {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.studio .of-sec--lavender {
+  background-color: var(--paper-2);
+  color: var(--ink);
+}
+
+.studio .of-hero {
+  background:
+    radial-gradient(70% 80% at 88% 12%, rgba(242, 179, 141, 0.42), transparent 58%),
+    radial-gradient(55% 50% at 8% 92%, rgba(242, 179, 141, 0.22), transparent 62%),
+    var(--bg);
+}
+
+.studio .of-hero::before {
+  background: none;
+}
+
+.studio .st-phero,
+.studio .st-404 {
+  background:
+    radial-gradient(70% 80% at 88% 12%, rgba(242, 179, 141, 0.36), transparent 58%),
+    var(--bg);
+}
+
+.studio .of-lead-sec {
+  background:
+    radial-gradient(70% 60% at 0% 0%, rgba(242, 179, 141, 0.28), transparent 70%),
+    var(--paper-2);
+}
+
+.studio .of-hero-lede,
+.studio .of-flagship-text,
+.studio .of-lead-copy > p,
+.studio .of-lead-copy li,
+.studio .of-head .of-intro,
+.studio .of-panel .of-lead {
+  color: var(--soft);
+}
+
+.studio .of-kicker,
+.studio .of-reassure,
+.studio .of-trust > span,
+.studio .of-card p,
+.studio .of-quote figcaption,
+.studio .of-muted {
+  color: var(--muted);
+}
+
+.studio .of-h1 .serif,
+.studio .of-flagship h2 .serif,
+.studio .of-h2 .serif {
+  color: var(--of-accent-light);
+}
+
+.studio .of-frame,
+.studio .of-form,
+.studio .of-form-done,
+.studio .of-panel {
+  background: rgba(255, 253, 251, 0.78);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.studio .of-input,
+.studio .of-select,
+.studio .of-textarea {
+  background: #fff;
+  color: var(--ink);
+  border-color: rgba(53, 46, 51, 0.16);
+}
+
+.studio .of-input:focus,
+.studio .of-select:focus,
+.studio .of-textarea:focus {
+  border-color: var(--of-accent-light);
+  box-shadow: 0 0 0 3px rgba(201, 106, 64, 0.2);
+}
+
+.studio .of-btn:not(.of-btn--ghost),
+.studio .of-sec--paper .of-btn:not(.of-btn--ghost),
+.studio .of-sec--lavender .of-btn:not(.of-btn--ghost) {
+  background: var(--pink);
+  color: var(--ink);
+}
+
+.studio .of-btn:not(.of-btn--ghost):hover,
+.studio .of-sec--paper .of-btn:not(.of-btn--ghost):hover,
+.studio .of-sec--lavender .of-btn:not(.of-btn--ghost):hover {
+  background: var(--rose);
+  color: var(--ink);
+}
+
+.studio .of-btn--ghost {
+  color: var(--ink);
+  border-color: rgba(53, 46, 51, 0.28);
+}
+
+.studio .of-btn--ghost:hover,
+.studio .of-sec--paper .of-btn--ghost:hover,
+.studio .of-sec--lavender .of-btn--ghost:hover {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.studio .of-badge {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--ink);
+}
+
+.studio a.of-card:hover,
+.studio .of-sec--paper a.of-card:hover,
+.studio .of-sec--lavender a.of-card:hover {
+  background: rgba(242, 179, 141, 0.16);
+}
+
+.studio .of-table thead th,
+.studio .of-sec--paper .of-table thead th,
+.studio .of-sec--lavender .of-table thead th {
+  background: rgba(53, 46, 51, 0.04);
+}
+
+.studio .of-callout,
+.studio .of-sec--paper .of-callout,
+.studio .of-sec--lavender .of-callout {
+  border-left-color: var(--of-accent-light);
+  background: rgba(242, 179, 141, 0.16);
+}
+
+.studio .of-quiz-opt:hover,
+.studio .of-quiz-opt[aria-checked="true"] {
+  background: rgba(242, 179, 141, 0.16);
+}
+
+.studio .of-result .of-level {
+  background: rgba(242, 179, 141, 0.28);
+  color: var(--of-accent);
+}
+
+.studio .of-chip span {
+  color: var(--ink);
+  border-color: rgba(53, 46, 51, 0.18);
+}
+
+.studio .of-chip input:checked + span {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.studio .of-tab[aria-selected="true"] {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.studio .of-lead-copy li b,
+.studio .of-quote figcaption b {
+  color: var(--ink);
+}
+
+.studio .of-mega-cta {
+  background: var(--pink);
+  color: var(--ink);
+}
+
+/* Diagram on a light hero */
+.studio .of-diagram .s-line {
+  stroke: rgba(53, 46, 51, 0.45);
+}
+
+.studio .of-diagram .s-dim {
+  stroke: rgba(53, 46, 51, 0.28);
+}
+
+.studio .of-diagram .s-perimeter {
+  fill: rgba(242, 179, 141, 0.16);
+}
+
+.studio .of-diagram .f-soft {
+  fill: rgba(242, 179, 141, 0.18);
+}
+
+.studio .of-diagram .f-ink {
+  fill: #fff;
+}
+
+.studio .of-diagram .f-acc {
+  fill: var(--pink);
+}
+
+.studio .of-diagram text[style] {
+  fill: var(--ink) !important;
+}
+
+/* Header stays transparent, like production: small labels only. The mega menu is the band that opens on hover. */
+.studio .st-header {
+  color: #fff8f2;
+  mix-blend-mode: difference;
+  background: transparent;
+  backdrop-filter: none;
+  border-bottom: 0;
+}
+
+.studio .st-logo-slot {
+  justify-self: start;
+  display: inline-flex;
+  visibility: hidden;
+}
+
+.studio .st-logo-slot svg {
+  width: auto;
+  height: 26px;
+}
+
+.studio .st-logo {
+  position: fixed;
+  top: 0;
+  left: var(--gutter);
+  z-index: 62;
+  height: var(--header-h);
+  color: var(--logo);
+  mix-blend-mode: normal;
+}
+
+.studio .st-logo svg {
+  filter:
+    drop-shadow(0 0 0.7px #fff8f2)
+    drop-shadow(0 0 7px rgba(255, 248, 242, 0.92));
+}
+
+.studio .st-logo[data-tone="ink"] {
+  color: var(--ink);
+}
+
+.studio .st-logo[data-tone="ink"] svg {
+  filter: none;
+}
+
+.studio .st-cta-slot {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.studio .st-header-cta {
+  position: fixed;
+  top: calc((var(--header-h) - 44px) / 2);
+  right: var(--gutter);
+  z-index: 62;
+  height: 44px;
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.studio .st-header-cta:hover {
+  background: var(--rose);
+  border-color: var(--rose);
+  color: var(--ink);
+}
+
+@media (max-width: 960px) {
+  .studio .st-header-cta,
+  .studio .st-cta-slot {
+    display: none;
+  }
+}
+
+.studio .st-menu {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.studio .st-footer {
+  background: var(--paper-2);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+.studio .st-cta-btn {
+  background: var(--pink);
+  color: var(--ink);
+}
+
+.studio .st-cta-btn:hover {
+  background: var(--rose);
+}
+
+.studio .st-pill--fill {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.studio .st-pill--fill:hover {
+  background: var(--rose);
+}
+
+.studio .st-loader {
+  background: var(--bg);
+  color: var(--logo);
+}
+
+.bt-curtain {
+  background: #fff8f2;
+  color: #352e33;
+}
+
+.bt-curtain-top {
+  color: #c96a40;
+}
+
+.studio .st-cursor {
+  mix-blend-mode: normal;
+}
+
+/* Blog */
+.studio .bl-search input {
+  background-color: #fff;
+  color: var(--ink);
+}
+
+.studio .bl-cover {
+  background: var(--paper-2);
+}
+
+.studio .bl-ph {
+  background:
+    linear-gradient(rgba(53, 46, 51, 0.06) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgba(53, 46, 51, 0.06) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(135deg, #fbeadf, #f2b38d);
+  color: var(--of-accent);
+}
+
+.studio .bl-filters button[aria-pressed="true"] {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.studio .bl-pager button:hover:not(:disabled),
+.studio .bl-pager button[aria-current="page"] {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
+}
+
+.studio .bl-prose pre {
+  background: var(--ink);
+  color: #fbeadf;
+}

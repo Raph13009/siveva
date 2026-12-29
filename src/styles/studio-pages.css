@@ -14,8 +14,8 @@
   flex-direction: column;
   justify-content: space-between;
   padding: 26px clamp(20px, 4vw, 58px) clamp(28px, 6vh, 64px);
-  background: #0b1028;
-  color: #f8f9fb;
+  background: #fff8f2;
+  color: #352e33;
   /* Hidden by visibility only: GSAP would read a CSS transform as its own offset */
   visibility: hidden;
   will-change: transform;
@@ -107,13 +107,13 @@
 
 /* Shared bits */
 .studio .st-pill--fill {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--ink);
 }
 
 .studio .st-pill--fill:hover {
-  background: #000;
+  background: var(--rose);
 }
 
 .studio .st-pill svg {
@@ -174,7 +174,7 @@
   min-height: clamp(640px, 100svh, 1080px);
   padding: calc(var(--header-h) + 22px) var(--gutter) 0;
   overflow: hidden;
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-phero[data-height="md"] {
@@ -301,7 +301,7 @@
   row-gap: 44px;
   padding: clamp(110px, 13vw, 190px) var(--gutter) clamp(100px, 12vw, 170px);
   border-top: 1px solid var(--line);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-cta > .st-paren {
@@ -404,7 +404,7 @@
 .studio .st-work-index {
   position: relative;
   padding-bottom: clamp(100px, 12vw, 170px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-wtools {
@@ -458,8 +458,8 @@
 
 .studio .st-wfilters button[aria-pressed="true"],
 .studio .st-wviews button[aria-pressed="true"] {
-  background: var(--text);
-  border-color: var(--text);
+  background: var(--pink);
+  border-color: var(--pink);
   color: var(--ink);
 }
 
@@ -941,7 +941,7 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: 24px;
   padding: clamp(110px, 13vw, 190px) var(--gutter) clamp(140px, 15vw, 220px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-case-summary-side {
@@ -1101,7 +1101,7 @@
   display: grid;
   gap: clamp(20px, 2.4vw, 36px);
   padding: clamp(100px, 12vw, 170px) var(--gutter);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-case-gallery-head {
@@ -1167,7 +1167,7 @@
 
 .studio .st-case-next {
   padding: clamp(90px, 11vw, 160px) var(--gutter) 0;
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-case-more {
@@ -1300,7 +1300,7 @@
 
 .studio .st-lightbox-bar button:hover,
 .studio .st-lightbox-nav button:hover {
-  background: var(--text);
+  background: var(--pink);
   color: var(--ink);
 }
 
@@ -1349,14 +1349,14 @@
    -------------------------------------------------------------------------- */
 .studio .st-about-photo {
   padding: 0 var(--gutter) clamp(90px, 11vw, 160px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-about-photo-frame {
   overflow: hidden;
   aspect-ratio: 1800 / 1150;
   border-radius: 4px;
-  background: var(--ink-2);
+  background: var(--paper-2);
 }
 
 .studio .st-about-photo-frame img {
@@ -1386,7 +1386,7 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: 24px;
   padding: clamp(40px, 5vw, 80px) var(--gutter) clamp(150px, 16vw, 230px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-about-side {
@@ -1511,7 +1511,7 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: 24px;
   padding: clamp(110px, 13vw, 190px) var(--gutter);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-about-stats {
@@ -1624,7 +1624,7 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: 24px;
   padding: clamp(80px, 10vw, 150px) var(--gutter) clamp(110px, 13vw, 180px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-legal-side {
@@ -1689,7 +1689,7 @@
   column-gap: 24px;
   min-height: 100svh;
   padding: calc(var(--header-h) + 22px) var(--gutter) clamp(48px, 7vh, 80px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-404 > .st-paren {
@@ -1762,7 +1762,7 @@
   row-gap: 56px;
   align-items: start;
   padding: clamp(48px, 6vw, 90px) var(--gutter) clamp(100px, 12vw, 170px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-convert-tool {
@@ -1835,8 +1835,8 @@
 }
 
 .studio .st-drop-idle:hover .st-pill {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--pink);
+  color: var(--ink);
 }
 
 .studio .st-drop-ico {
@@ -2041,7 +2041,7 @@
 
 .studio .st-convert-why {
   padding: 0 var(--gutter) clamp(110px, 13vw, 180px);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-convert-why .st-label {
@@ -2203,7 +2203,7 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: 24px;
   padding: clamp(100px, 12vw, 170px) var(--gutter);
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .studio .st-faq-head {
@@ -2321,7 +2321,7 @@
   padding: 32px;
   border: 1px solid var(--line);
   border-radius: 24px;
-  background: #141413;
+  background: var(--paper);
 }
 
 .studio .st-convert-overlay-step {

@@ -12,6 +12,8 @@ import { Cursor } from "@/components/studio/Cursor";
 import { useLocale } from "@/i18n/locale-context";
 import "@/styles/studio.css";
 import "@/styles/studio-pages.css";
+import "@/styles/offer.css";
+import "@/styles/brand-theme.css";
 
 /** Scrolls to an element id (from a URL hash), through Lenis when it runs. */
 function scrollToHash(hash: string, lenis: Lenis | null) {
@@ -51,7 +53,7 @@ export default function StudioLayout({ children }: { children?: ReactNode; local
     const prev = { html: html.style.overflowX, body: body.style.overflowX, bg: body.style.backgroundColor };
     html.style.overflowX = "clip";
     body.style.overflowX = "clip";
-    body.style.backgroundColor = "#0b1028";
+    body.style.backgroundColor = "#fff8f2";
     return () => {
       html.style.overflowX = prev.html;
       body.style.overflowX = prev.body;
@@ -116,7 +118,7 @@ export default function StudioLayout({ children }: { children?: ReactNode; local
         <StudioFonts />
         <Helmet>
           <html lang={locale} />
-          <meta name="theme-color" content="#0B1028" />
+          <meta name="theme-color" content="#FFF8F2" />
         </Helmet>
         <div className="studio">
           <a className="st-skip" href="#contenu" data-smooth-scroll="true">
